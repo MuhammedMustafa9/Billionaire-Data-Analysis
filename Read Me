@@ -1,0 +1,76 @@
+# 💰 Billionaire Data Analysis (Power BI)
+
+## 📌 Overview
+This project analyzes a global billionaire dataset using Power BI to uncover insights about wealth distribution, industries, and geographic trends.
+
+---
+
+## 🎯 Objectives
+- Clean and prepare dataset
+- Analyze wealth distribution
+- Identify top industries and regions
+- Build interactive dashboards
+
+---
+
+## 🛠 Tools & Technologies
+- Power BI  
+- DAX  
+- Data Cleaning  
+
+---
+
+## 📊 Dashboard Preview
+
+### 🔹 Main Dashboard
+![Dashboard](images/dashboard.png)
+
+### 🔹 Bar Chart - Top Industries
+![Bar Chart](images/bar_chart.png)
+
+### 🔹 Stacked Chart - Continent vs Wealth Category
+![Stacked Chart](images/stacked_chart.png)
+
+### 🔹 KPI View
+https://drive.google.com/file/d/15BYQWMH9T4o_1joOcuCLxT3GVLRECciW/view?usp=sharing
+
+---
+
+## 🎥 Project Demo
+
+👉 **Watch Full Demo Video:**  
+https://drive.google.com/file/d/1nErf0bMBe3cCJcZ6jjSX66wBZPD40koH/view?usp=sharing
+
+---
+
+## 📈 Key Visualizations
+- Top 10 Industries by Billionaires  
+- Billionaires by Continent & Wealth Category  
+- KPI: Total Wealth vs Target  
+- Interactive Slicer (Continent)  
+
+---
+
+## 🧮 DAX Measures
+- Average Wealth  
+- % Billionaires under 50  
+- Total Wealth  
+
+---
+
+## 🔍 Key Insights
+- The highest concentration of billionaire wealth is in [Add your result]  
+- The top industry is [Add your result]  
+- There is a [positive/weak] relationship between GDP and number of billionaires  
+
+---
+
+## 📁 Files
+- `.pbix` Power BI file  
+- Dataset (CSV)  
+- Screenshots  
+
+---
+
+## 🚀 Author
+Mohamed Mostafa
